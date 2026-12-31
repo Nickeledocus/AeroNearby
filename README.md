@@ -24,6 +24,12 @@ The app itself is in Dutch. This README gives the Dutch button names with a tran
 
 Not every detail is known for every aircraft. The departure time is an estimate based on distance and speed.
 
+E-ink display:
+<img width="1343" height="1600" alt="E-ink_Screen" src="https://github.com/user-attachments/assets/dcba9d34-3dd7-4639-be63-c6a5809acb7f" />
+
+Widget:
+<img width="1080" height="1593" alt="Widget_Screen" src="https://github.com/user-attachments/assets/73ecbc46-777a-40fc-845b-1a743452d7ba" />
+
 ## What you need
 
 - A phone with Android 12 or later and Bluetooth.
