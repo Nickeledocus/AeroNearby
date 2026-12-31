@@ -1,0 +1,18 @@
+# Bouwresultaten en lokale instellingen
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# APK-bestanden horen bij een GitHub-release, niet in de broncode
+*.apk
+*.aab
+
+# Nooit publiceren: ondertekensleutel en wachtwoorden
+*.p12
+*.jks
+*.keystore
+keystore.properties

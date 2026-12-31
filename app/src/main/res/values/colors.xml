@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kleuren van de RX-78-2, overgenomen uit de Claude-widget -->
+<resources>
+    <color name="ground">#F5F6F8</color>
+    <color name="ink">#14213F</color>
+    <color name="soft">#4B5875</color>
+    <color name="box">#1D4FA3</color>
+    <color name="accent">#D3222F</color>
+    <color name="track">#1D4FA3</color>
+    <color name="launcher">#1D4FA3</color>
+</resources>
