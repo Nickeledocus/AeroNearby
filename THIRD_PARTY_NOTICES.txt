@@ -1,0 +1,45 @@
+XteCodec.kt and TagUploader.kt follow the XTE protocol from eigger/hass-ble-esl:
+https://github.com/eigger/hass-ble-esl
+
+Groundwork for the StarTag MS01: Tag Studio by cowchimp
+https://github.com/cowchimp/tag-studio
+That project found the MS01 reply (01ffeb), the two checksums to avoid
+(0x01 and 0x1a), and the working sequence and packet size.
+
+License of hass-ble-esl:
+
+MIT License
+
+Copyright (c) 2025 eigger
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+The icons ic_vliegtuig.xml, ic_launcher_plane.xml and ic_refresh.xml use shapes
+from Google's Material Icons (Apache License 2.0, colors and sizes changed):
+https://github.com/google/material-design-icons
+
+The APK contains the Kotlin standard library by JetBrains (Apache License 2.0):
+https://github.com/JetBrains/kotlin
+
+The folder gradle/wrapper and the files gradlew and gradlew.bat come from Gradle
+(Apache License 2.0): https://github.com/gradle/gradle
+
+The text of the Apache License 2.0 is in licenses/Apache-2.0.txt
